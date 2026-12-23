@@ -18,7 +18,7 @@ report issues and submit changes.
 ```bash
 pip install -r requirements.txt
 python scripts/fetch_data.py   # the tests read the domain data
-pip install --no-deps -e .
+pip install -e ".[dev]"
 pytest tests                   # 86 tests, no network or GPU needed
 ```
 
